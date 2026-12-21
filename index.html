@@ -10,63 +10,47 @@
 
   <header class="header">
     <div class="container header__inner">
-      <a class="header__logo" href="#top" aria-label="РумТибет — на главную">
+      <a class="header__logo" aria-label="РумТибет — на главную">
         <img src="icons/logo.svg" alt="РумТибет" width="120" height="56">
       </a>
       <nav class="nav" aria-label="Главное меню">
         <ul class="nav__list">
-          <li><a class="nav__link" href="#top">Главная</a></li>
-          <li><a class="nav__link" href="#about">Про нас</a></li>
-          <li><a class="nav__link" href="#programs">Программа тура</a></li>
-          <li><a class="nav__link" href="#popular">Стоимость</a></li>
-          <li><a class="nav__link" href="#blog">Блог</a></li>
-          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+          <li><a class="nav__link">Главная</a></li>
+          <li><a class="nav__link">Про нас</a></li>
+          <li><a class="nav__link">Программа тура</a></li>
+          <li><a class="nav__link">Стоимость</a></li>
+          <li><a class="nav__link">Блог</a></li>
+          <li><a class="nav__link">Контакты</a></li>
         </ul>
       </nav>
-      <a class="btn btn--dark header__btn" href="#contacts">Консультация</a>
+      <a class="btn btn--dark header__btn">Консультация</a>
     </div>
   </header>
 
   <main>
-    <!-- Первый экран -->
+<!-- Первый экран -->
     <section class="hero" id="top">
       <div class="container hero__inner">
         <h1 class="hero__title">Насладись прогулкой в горах <br>с командой единомышленников</h1>
 
-        <form class="search" action="#" method="get">
+        <div class="search">
           <div class="search__field">
-            <select class="search__control search__select" id="search-location" name="location" required>
-              <option value="" disabled selected hidden>Локация для тура</option>
-              <option value="tibet">Тибет</option>
-              <option value="altai">Алтай</option>
-              <option value="caucasus">Кавказ</option>
-              <option value="nepal">Непал</option>
-            </select>
-            <label class="search__label" for="search-location">выберите из списка</label>
+            <div class="search__control search__select">Локация для тура</div>
+            <p class="search__label">выберите из списка</p>
           </div>
 
           <div class="search__field">
-            <div class="search__date-wrap">
-              <input class="search__control search__date" type="date" id="search-date" name="date" required>
-              <span class="search__placeholder" aria-hidden="true">Дата похода</span>
-            </div>
-            <label class="search__label" for="search-date">укажите диапазон</label>
+            <div class="search__control search__date">Дата похода</div>
+            <p class="search__label">укажите диапазон</p>
           </div>
 
           <div class="search__field">
-            <select class="search__control search__select" id="search-people" name="people" required>
-              <option value="" disabled selected hidden>Участники</option>
-              <option value="4">4 человека</option>
-              <option value="5">5 человек</option>
-              <option value="6">6 человек</option>
-              <option value="8">8 человек</option>
-              <option value="10">10 и более</option>
-            </select>
-            <label class="search__label" for="search-people">минимум 4 человека</label>
+            <div class="search__control search__select">Участники</div>
+            <p class="search__label">минимум 4 человека</p>
           </div>
 
-          <button class="btn btn--light search__btn" type="submit">Найти программу</button>
-        </form>
+          <button class="btn btn--light search__btn" type="button">Найти программу</button>
+        </div>
       </div>
     </section>
 
@@ -74,9 +58,9 @@
     <section class="about" id="about">
       <div class="container about__inner">
         <div class="about__media">
-          <img class="about__img about__img--back" src="images/about-1.jpg" alt="Заснеженная горная вершина в облаках" width="350" height="396">
+          <img class="about__img about__img--back" src="images/about-1.png" alt="Заснеженная горная вершина в облаках" width="350" height="400">
           <div class="about__video">
-            <img class="about__img about__img--front" src="images/about-2.jpg" alt="Домик у леса на фоне гор" width="350" height="396">
+            <img class="about__img about__img--front" src="images/about-2.png" alt="Домик у леса на фоне гор" width="350" height="396">
             <button class="about__play" type="button" aria-label="Смотреть видео о походе">
               <img src="icons/play.svg" alt="" width="20" height="20">
             </button>
@@ -86,7 +70,7 @@
           <p class="section-label">о нашем походе</p>
           <h2 class="section-title">Исследуйте все горные массивы мира вместе с нами</h2>
           <p class="about__text">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur" и занялся его поисками в классической латинской литературе.</p>
-          <a class="btn btn--dark" href="#programs">Программа тура</a>
+          <a class="btn btn--dark">Программа тура</a>
         </div>
       </div>
     </section>
@@ -123,14 +107,14 @@
             </li>
           </ul>
 
-          <a class="btn btn--dark" href="#popular">Стоимость программ</a>
+          <a class="btn btn--dark">Стоимость программ</a>
         </div>
 
         <div class="programs__photos">
-          <img class="programs__photo programs__photo--1" src="images/program-1.jpg" alt="Бирюзовая горная река и чашка чая" width="250" height="250">
-          <img class="programs__photo programs__photo--2" src="images/program-2.jpg" alt="Путешественник над каньоном" width="250" height="250">
-          <img class="programs__photo programs__photo--3" src="images/program-3.jpg" alt="Снегоход на заснеженной вершине" width="250" height="250">
-          <img class="programs__photo programs__photo--4" src="images/program-4.jpg" alt="Горная долина с красным ручьём" width="250" height="250">
+          <img class="programs__photo programs__photo--1" src="images/program-1.png" alt="Бирюзовая горная река и чашка чая" width="250" height="250">
+          <img class="programs__photo programs__photo--2" src="images/program-2.png" alt="Путешественник над каньоном" width="250" height="250">
+          <img class="programs__photo programs__photo--3" src="images/program-3.png" alt="Снегоход на заснеженной вершине" width="250" height="250">
+          <img class="programs__photo programs__photo--4" src="images/program-4.png" alt="Горная долина с красным ручьём" width="250" height="250">
         </div>
       </div>
     </section>
@@ -156,7 +140,7 @@
             </div>
           </li>
           <li class="card">
-            <img class="card__img" src="images/popular-2.jpg" alt="Звёздное небо над заснеженными горами" width="380" height="500">
+            <img class="card__img" src="images/фоновое изображение (1).png" alt="Звёздное небо над заснеженными горами" width="380" height="500">
             <span class="card__rating"><img src="icons/star.svg" alt="" width="16" height="16">4.5</span>
             <div class="card__info">
               <div>
@@ -167,7 +151,7 @@
             </div>
           </li>
           <li class="card">
-            <img class="card__img" src="images/popular-3.jpg" alt="Девушка занимается йогой на вершине на закате" width="380" height="500">
+            <img class="card__img" src="images/фоновое изображение (2).png" alt="Девушка занимается йогой на вершине на закате" width="380" height="500">
             <span class="card__rating"><img src="icons/star.svg" alt="" width="16" height="16">5.0</span>
             <div class="card__info">
               <div>
@@ -180,7 +164,7 @@
         </ul>
 
         <div class="section-action">
-          <a class="btn btn--dark" href="#popular">Рейтинг направлений</a>
+          <a class="btn btn--dark">Рейтинг направлений</a>
         </div>
       </div>
     </section>
@@ -195,56 +179,56 @@
 
         <div class="blog__grid">
           <article class="post">
-            <img class="post__img" src="images/blog-1.jpg" alt="Разноцветные дома на скалах у моря" width="232" height="280">
+            <img class="post__img" src="images/blok-1.png" alt="Разноцветные дома на скалах у моря" width="232" height="280">
             <div class="post__body">
-              <h3 class="post__title"><a href="#blog">Красивая Италия, какая она в реальности?</a></h3>
+              <h3 class="post__title"><a>Красивая Италия, какая она в реальности?</a></h3>
               <p class="post__text">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
               <div class="post__footer">
                 <time class="post__date" datetime="2023-04-01">01/04/2023</time>
-                <a class="post__link" href="#blog">читать статью</a>
+                <a class="post__link">читать статью</a>
               </div>
             </div>
           </article>
 
           <article class="post">
-            <img class="post__img" src="images/blog-2.jpg" alt="Крыло самолёта над облаками на закате" width="232" height="280">
+            <img class="post__img" src="images/blok-2.png" alt="Крыло самолёта над облаками на закате" width="232" height="280">
             <div class="post__body">
-              <h3 class="post__title"><a href="#blog">Долой сомнения! Весь мир открыт для вас!</a></h3>
+              <h3 class="post__title"><a>Долой сомнения! Весь мир открыт для вас!</a></h3>
               <p class="post__text">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации ... независимые способы реализации соответствующих условий активизации.</p>
               <div class="post__footer">
                 <time class="post__date" datetime="2023-04-01">01/04/2023</time>
-                <a class="post__link" href="#blog">читать статью</a>
+                <a class="post__link">читать статью</a>
               </div>
             </div>
           </article>
 
           <article class="post">
-            <img class="post__img" src="images/blog-3.jpg" alt="Путешественница с рюкзаком в узкой улочке" width="232" height="280">
+            <img class="post__img" src="images/blok-3.png" alt="Путешественница с рюкзаком в узкой улочке" width="232" height="280">
             <div class="post__body">
-              <h3 class="post__title"><a href="#blog">Как подготовиться к путешествию в одиночку?</a></h3>
+              <h3 class="post__title"><a>Как подготовиться к путешествию в одиночку?</a></h3>
               <p class="post__text">Для современного мира базовый вектор развития предполагает.</p>
               <div class="post__footer">
                 <time class="post__date" datetime="2023-04-01">01/04/2023</time>
-                <a class="post__link" href="#blog">читать статью</a>
+                <a class="post__link">читать статью</a>
               </div>
             </div>
           </article>
 
           <article class="post">
-            <img class="post__img" src="images/blog-4.jpg" alt="Тадж-Махал и его отражение в бассейне" width="232" height="280">
+            <img class="post__img" src="images/blok-4.png" alt="Тадж-Махал и его отражение в бассейне" width="232" height="280">
             <div class="post__body">
-              <h3 class="post__title"><a href="#blog">Индия ... летим?</a></h3>
+              <h3 class="post__title"><a>Индия ... летим?</a></h3>
               <p class="post__text">Для современного мира базовый.</p>
               <div class="post__footer">
                 <time class="post__date" datetime="2023-04-01">01/04/2023</time>
-                <a class="post__link" href="#blog">читать статью</a>
+                <a class="post__link">читать статью</a>
               </div>
             </div>
           </article>
         </div>
 
         <div class="section-action">
-          <a class="btn btn--dark" href="#blog">Другие материалы</a>
+          <a class="btn btn--dark">Другие материалы</a>
         </div>
       </div>
     </section>
@@ -258,16 +242,16 @@
         </div>
 
         <ul class="gallery__grid">
-          <li class="gallery__item gallery__item--wide"><img src="images/gallery-1.jpg" alt="Фотограф среди воздушных шаров в Каппадокии" width="580" height="250"></li>
-          <li class="gallery__item"><img src="images/gallery-2.jpg" alt="Карта, рюкзак и объектив" width="280" height="250"></li>
-          <li class="gallery__item"><img src="images/gallery-3.jpg" alt="Отель-парус в Дубае с высоты" width="280" height="250"></li>
-          <li class="gallery__item"><img src="images/gallery-4.jpg" alt="Лодки у песчаного берега с высоты" width="280" height="250"></li>
-          <li class="gallery__item gallery__item--wide"><img src="images/gallery-5.jpg" alt="Путешественник над изгибом реки в каньоне" width="580" height="250"></li>
-          <li class="gallery__item"><img src="images/gallery-6.jpg" alt="Блокнот, фотоаппарат и лупа на старой карте" width="280" height="250"></li>
+          <li class="gallery__item gallery__item--wide"><img src="images/gallery-1.png" alt="Фотограф среди воздушных шаров в Каппадокии" width="580" height="250"></li>
+          <li class="gallery__item"><img src="images/gallery-2.png" alt="Карта, рюкзак и объектив" width="280" height="250"></li>
+          <li class="gallery__item"><img src="images/gallery-3.png" alt="Отель-парус в Дубае с высоты" width="280" height="250"></li>
+          <li class="gallery__item"><img src="images/gallery-4.png" alt="Лодки у песчаного берега с высоты" width="280" height="250"></li>
+          <li class="gallery__item gallery__item--wide"><img src="images/gallery-5.png" alt="Путешественник над изгибом реки в каньоне" width="580" height="250"></li>
+          <li class="gallery__item"><img src="images/gallery-6.png" alt="Блокнот, фотоаппарат и лупа на старой карте" width="280" height="250"></li>
         </ul>
 
         <div class="section-action">
-          <a class="btn btn--dark" href="#gallery">Наш pinterest</a>
+          <a class="btn btn--dark">Наш pinterest</a>
         </div>
       </div>
     </section>
@@ -280,14 +264,14 @@
             <p class="section-label">актуально</p>
             <h2 class="subscribe__title" id="subscribe-title">Получайте полезные рассылки о путешествиях</h2>
           </div>
-          <form class="subscribe__form" action="#" method="post">
-            <label class="subscribe__label" for="subscribe-email">Введите e-mail адрес</label>
+          <div class="subscribe__form">
+            <p class="subscribe__label">Введите e-mail адрес</p>
             <div class="subscribe__row">
-              <input class="subscribe__input" type="email" id="subscribe-email" name="email" placeholder="name@domain.com" required>
-              <button class="btn btn--dark subscribe__btn" type="submit">Подписаться на новости</button>
+              <div class="subscribe__input">name@domain.com</div>
+              <button class="btn btn--dark subscribe__btn" type="button">Подписаться на новости</button>
             </div>
-            <p class="subscribe__note">подписываясь на новости, вы автоматически соглашаетесь с <a href="#contacts">условиями обработки персональных данных</a> и <a href="#contacts">правилами рекламных рассылок</a></p>
-          </form>
+            <p class="subscribe__note">подписываясь на новости, вы автоматически соглашаетесь с <a>условиями обработки персональных данных</a> и <a>правилами рекламных рассылок</a></p>
+          </div>
         </div>
       </div>
     </section>
@@ -299,36 +283,36 @@
         <h2 class="footer__title">Компания «РумТибет»</h2>
         <p class="footer__text">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.</p>
         <address class="footer__contacts">
-          <a href="mailto:info@domain.com">info@domain.com</a>
-          <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+          <a>info@domain.com</a>
+          <a>+7 (123) 456-78-90</a>
         </address>
         <ul class="socials">
-          <li><a class="socials__link" href="#contacts" aria-label="Telegram"><img src="icons/telegram.svg" alt="" width="24" height="24"></a></li>
-          <li><a class="socials__link" href="#contacts" aria-label="ВКонтакте"><img src="icons/vk.svg" alt="" width="24" height="24"></a></li>
-          <li><a class="socials__link" href="#contacts" aria-label="Pinterest"><img src="icons/pinterest.svg" alt="" width="24" height="24"></a></li>
-          <li><a class="socials__link" href="#contacts" aria-label="Skype"><img src="icons/skype.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="socials__link" aria-label="Telegram"><img src="icons/telegram.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="socials__link" aria-label="ВКонтакте"><img src="icons/vk.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="socials__link" aria-label="Pinterest"><img src="icons/pinterest.svg" alt="" width="24" height="24"></a></li>
+          <li><a class="socials__link" aria-label="Skype"><img src="icons/skype.svg" alt="" width="24" height="24"></a></li>
         </ul>
       </div>
 
       <nav class="footer__col" aria-label="Наши услуги">
         <h2 class="footer__title">Наши услуги</h2>
         <ul class="footer__list">
-          <li><a class="footer__link" href="#programs">Прогулки в горы летом</a></li>
-          <li><a class="footer__link" href="#programs">Зимние походы в горы</a></li>
-          <li><a class="footer__link" href="#programs">Посещение храмов в горах</a></li>
-          <li><a class="footer__link" href="#programs">Экстремальные виды туризма</a></li>
-          <li><a class="footer__link" href="#programs">Походы в джунглях Амазонии</a> <span class="footer__badge">new</span></li>
-          <li><a class="footer__link" href="#programs">Путешествия по Тибету</a></li>
+          <li><a class="footer__link">Прогулки в горы летом</a></li>
+          <li><a class="footer__link">Зимние походы в горы</a></li>
+          <li><a class="footer__link">Посещение храмов в горах</a></li>
+          <li><a class="footer__link">Экстремальные виды туризма</a></li>
+          <li><a class="footer__link">Походы в джунглях Амазонии</a> <span class="footer__badge">new</span></li>
+          <li><a class="footer__link">Путешествия по Тибету</a></li>
         </ul>
       </nav>
 
       <nav class="footer__col" aria-label="Важно для путешествий">
         <h2 class="footer__title">Важно для путешествий</h2>
         <ul class="footer__list">
-          <li><a class="footer__link" href="#blog">Как собрать в долгий поход?</a></li>
-          <li><a class="footer__link" href="#blog">Жизненно важные предметы для похода</a></li>
-          <li><a class="footer__link" href="#blog">Медицинская страховка, гарантии безопасности</a></li>
-          <li><a class="footer__link" href="#blog">Если вы врач - загляните сюда</a></li>
+          <li><a class="footer__link">Как собрать в долгий поход?</a></li>
+          <li><a class="footer__link">Жизненно важные предметы для похода</a></li>
+          <li><a class="footer__link">Медицинская страховка, гарантии безопасности</a></li>
+          <li><a class="footer__link">Если вы врач - загляните сюда</a></li>
         </ul>
       </nav>
     </div>
@@ -336,7 +320,7 @@
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
         <p>ИП Константинопольский К.К., 2023</p>
-        <a class="footer__policy" href="#contacts">Политика обработки персональных данных</a>
+        <a class="footer__policy">Политика обработки персональных данных</a>
       </div>
     </div>
   </footer>
