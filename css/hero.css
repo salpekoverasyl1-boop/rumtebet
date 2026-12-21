@@ -1,0 +1,72 @@
+/* ===== Первый экран ===== */
+.hero {
+  position: relative;
+  min-height: 960px;
+  padding-top: var(--header-h);
+  background: linear-gradient(180deg, rgba(24, 18, 30, 0.2) 0%, rgba(24, 18, 30, 0.35) 100%),
+    url("../images/hero-bg.jpg") center / cover no-repeat;
+  color: var(--white);
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero__inner { width: 100%; padding-bottom: 80px; }
+
+.hero__title {
+  margin-bottom: 64px;
+  font-family: "Unbounded", "Nunito", Arial, sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.search {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 40px 32px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.search__field { flex: 1 1 0; min-width: 0; }
+
+/* поля поиска — только надписи, без выпадающих списков и календаря */
+.search__control {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 56px;
+  padding: 0 48px 0 20px;
+  border: 1px solid var(--white);
+  border-radius: 4px;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.search__control:hover { border-color: var(--yellow); background-color: rgba(255, 255, 255, 0.08); }
+
+.search__select { background-image: url("../icons/chevron-down.svg"); }
+.search__date { background-image: url("../icons/calendar.svg"); }
+
+.search__label {
+  margin-top: 12px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.search__btn { flex: 0 0 auto; height: 56px; padding: 0 40px; }

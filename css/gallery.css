@@ -1,0 +1,22 @@
+/* ===== Фотоотчёт ===== */
+.gallery { padding: 120px 0 100px; }
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 20px;
+}
+
+.gallery__item { overflow: hidden; border-radius: 6px; }
+
+.gallery__item--wide { grid-column: span 2; }
+
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter var(--transition);
+}
+
+.gallery__item:hover img { filter: brightness(1.12) saturate(1.1); }

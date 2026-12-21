@@ -1,0 +1,52 @@
+/* ===== О походе ===== */
+.about { padding: 140px 0 120px; }
+
+.about__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.about__media {
+  position: relative;
+  flex: 0 0 500px;
+  height: 540px;
+}
+
+.about__img {
+  width: 350px;
+  height: 396px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.about__img--back { position: absolute; top: 0; left: 0; }
+
+.about__video { position: absolute; left: 130px; bottom: 0; z-index: 1; }
+
+.about__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  padding: 0 0 0 4px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: background-color var(--transition), box-shadow var(--transition);
+}
+
+.about__play:hover { background: var(--white); box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.3); }
+
+.about__content { flex: 0 1 580px; }
+
+.about__content .section-title { margin-bottom: 40px; }
+
+.about__text { margin-bottom: 40px; line-height: 1.7; }

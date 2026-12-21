@@ -1,0 +1,63 @@
+/* ===== Блог ===== */
+.blog { padding: 120px 0; }
+
+.blog__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.post {
+  display: flex;
+  gap: 32px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #fdfdfd;
+  transition: box-shadow var(--transition);
+}
+
+.post:hover { box-shadow: 0 8px 24px rgba(24, 18, 30, 0.12); }
+
+.post__img {
+  flex: 0 0 232px;
+  width: 232px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.post__body { display: flex; flex-direction: column; flex: 1; padding: 16px 0 4px; }
+
+.post__title { margin-bottom: 24px; font-size: 22px; font-weight: 700; line-height: 1.4; }
+
+.post__title a {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.post:hover .post__title a,
+.post__title a:hover { color: var(--green); text-decoration-color: var(--green); }
+
+.post__text {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.post__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 14px;
+}
+
+.post__date { color: var(--yellow); }
+
+.post__link { font-weight: 700; }
+.post__link:hover { color: var(--yellow); }
